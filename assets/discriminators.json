@@ -1,0 +1,20 @@
+{
+    "book": {
+        "title": "string",
+        "author": "string",
+        "release_date": "Date",
+        "rating": "number"
+    },
+    "movie": {
+        "title": "string",
+        "director": "string",
+        "release_date": "Date",
+        "rating": "number"
+    },
+    "tvShow": {
+        "title": "string",
+        "season": "string",
+        "release_date": "Date",
+        "rating": "number"
+    }
+}
